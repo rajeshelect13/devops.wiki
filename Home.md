@@ -11,4 +11,3 @@ Welcome to the devops wiki!###
 | `8`|
 | `9`|
 
-stateNormal{ textColor = #RRGGBBAA }
