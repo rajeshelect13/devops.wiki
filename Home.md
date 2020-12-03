@@ -1,7 +1,7 @@
 Welcome to the devops wiki!### 
 | `No` | `ELB Name` | `Type` | `Listner Port` | `Target Group Name` | `Target Group Port` | `Instance` | `Instance Port` | `AZ` |
 | --- |--- |---|---|---|---|---|---|---|
-| `1`| *rajesh* |  
+| `1`| *rajesh* | |
 | `2`|
 | `3`|
 | `4`|
@@ -10,3 +10,5 @@ Welcome to the devops wiki!###
 | `7`|
 | `8`|
 | `9`|
+
+stateNormal{ textColor = #RRGGBBAA }
